@@ -1,0 +1,93 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.example:recruitmentats >---------------------
+[INFO] Building recruitmentats 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:4.1.0:run (default-cli) > test-compile @ recruitmentats >>>
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ recruitmentats ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ recruitmentats ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 93 source files with javac [debug parameters release 17] to target\classes
+[INFO] Annotation processing is enabled because one or more processors were found
+  on the class path. A future release of javac may disable annotation processing
+  unless at least one processor is specified by name (-processor), or a search
+  path is specified (--processor-path, --processor-module-path), or annotation
+  processing is enabled explicitly (-proc:only, -proc:full).
+  Use -Xlint:-options to suppress this message.
+  Use -proc:none to disable annotation processing.
+[WARNING] /c:/Users/pandi/OneDrive/Desktop/ats/backend/src/main/java/com/example/springapp/model/Notification.java:[27,21] @Builder will ignore the initializing expression entirely. If you want the initializing expression to serve as default, add @Builder.Default. If it is not supposed to be settable during building, make the field final.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ recruitmentats ---
+[INFO] skip non existing resourceDirectory c:\Users\pandi\OneDrive\Desktop\ats\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ recruitmentats ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] 
+[INFO] <<< spring-boot:4.1.0:run (default-cli) < test-compile @ recruitmentats <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:4.1.0:run (default-cli) @ recruitmentats ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.0)
+
+2026-09-02T13:57:01.965+05:30  INFO 18340 --- [recruitmentats] [           main] c.e.springapp.RecruitmentAtsApplication  : Starting RecruitmentAtsApplication using Java 21.0.11 with PID 18340 (C:\Users\pandi\OneDrive\Desktop\ats\backend\target\classes started by pandi in c:\Users\pandi\OneDrive\Desktop\ats\backend)
+2026-09-02T13:57:01.969+05:30  INFO 18340 --- [recruitmentats] [           main] c.e.springapp.RecruitmentAtsApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-09-02T13:57:03.225+05:30  INFO 18340 --- [recruitmentats] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-09-02T13:57:03.356+05:30  INFO 18340 --- [recruitmentats] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 119 ms. Found 10 JPA repository interfaces.
+2026-09-02T13:57:04.076+05:30  INFO 18340 --- [recruitmentats] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-09-02T13:57:04.093+05:30  INFO 18340 --- [recruitmentats] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-02T13:57:04.093+05:30  INFO 18340 --- [recruitmentats] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-09-02T13:57:04.160+05:30  INFO 18340 --- [recruitmentats] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2118 ms
+2026-09-02T13:57:04.355+05:30  INFO 18340 --- [recruitmentats] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-09-02T13:57:04.414+05:30  INFO 18340 --- [recruitmentats] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.1.Final
+2026-09-02T13:57:04.903+05:30  INFO 18340 --- [recruitmentats] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-09-02T13:57:04.965+05:30  INFO 18340 --- [recruitmentats] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-09-02T13:57:05.184+05:30  INFO 18340 --- [recruitmentats] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@24435620
+2026-09-02T13:57:05.186+05:30  INFO 18340 --- [recruitmentats] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-09-02T13:57:05.284+05:30  INFO 18340 --- [recruitmentats] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/recruitmentats?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: recruitmentats/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-09-02T13:57:06.623+05:30  INFO 18340 --- [recruitmentats] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-09-02T13:57:06.748+05:30  INFO 18340 --- [recruitmentats] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-09-02T13:57:06.865+05:30  INFO 18340 --- [recruitmentats] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-09-02T13:57:07.805+05:30  INFO 18340 --- [recruitmentats] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name customUserDetailsService
+2026-09-02T13:57:08.646+05:30  INFO 18340 --- [recruitmentats] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-09-02T13:57:08.654+05:30  INFO 18340 --- [recruitmentats] [           main] c.e.springapp.RecruitmentAtsApplication  : Started RecruitmentAtsApplication in 7.297 seconds (process running for 7.847)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  03:11 min
+[INFO] Finished at: 2026-09-02T14:00:00+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:4.1.0:run (default-cli) on project recruitmentats: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+
+c:\Users\pandi\OneDrive\Desktop\ats\backend>

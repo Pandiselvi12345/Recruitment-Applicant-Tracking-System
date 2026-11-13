@@ -1,0 +1,2 @@
+import api from './api.js'
+export const requisitionService = { getAll: () => api.get('/requisitions'), getById: (id) => api.get(`/requisitions/${id}`), create: (d) => api.post('/requisitions', d), update: (id, d) => api.put(`/requisitions/${id}`, d), delete: (id) => api.delete(`/requisitions/${id}`), approve: (id) => api.put(`/requisitions/${id}/approve`), reject: (id) => api.put(`/requisitions/${id}/reject`) }
